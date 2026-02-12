@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reportinput"
+version = "0.0.1"
+description = "Utility for extracting common normalized elements from two differently formatted string inputs."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "James Westfall", email = "james.westfall@neat.no" }
+]
+
+[project.scripts]
+reportinput = "reportinput.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
